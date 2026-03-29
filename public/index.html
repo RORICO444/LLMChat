@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM聊天程序</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>LLM聊天程序</h1>
+            <div id="persona-info"></div>
+        </div>
+        
+        <div class="chat-messages" id="chat-messages">
+            <!-- 消息将在这里显示 -->
+        </div>
+        
+        <div class="chat-input">
+            <input type="text" id="message-input" placeholder="输入消息...">
+            <button id="send-button">发送</button>
+        </div>
+        
+        <div class="chat-sidebar">
+            <h3>最近记忆</h3>
+            <div id="memories-list"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
